@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 색 조합 15가지: 방문할 때마다 무작위로 고르고, 같은 방문 동안에는 유지합니다. 색을 바꾸려면 아래 목록(배경, 글자, 강조)을 고치세요. -->
+<script>(function(){var P=[["#FFFFFF","#111111","#CC313D"],["#F4F3EF","#111111","#FF4B12"],["#F2EFE6","#1A1A1A","#1F4BD8"],["#111111","#F2F0EA","#FF5A1F"],["#E9E6DD","#262626","#2F7D4F"],["#FFF8E7","#1B1B1B","#C98A00"],["#EEF1F4","#0E1A2B","#E23D28"],["#F7E9E3","#2A1A16","#B5442C"],["#0F2A1D","#EDE8DA","#D8F05A"],["#FAFAFA","#222222","#7B4FE0"],["#F3EDE2","#3A2E26","#0E7C86"],["#1C1C2E","#ECECF4","#FF6EC7"],["#FFFFFF","#000000","#00A86B"],["#EAE4F2","#1D1530","#FF5A36"],["#F5F0E1","#102A43","#C8102E"]],i;try{i=sessionStorage.getItem("pal")}catch(e){}if(i===null||!P[i]){i=Math.floor(Math.random()*P.length);try{sessionStorage.setItem("pal",i)}catch(e){}}var s=document.documentElement.style,p=P[i];s.setProperty("--paper",p[0]);s.setProperty("--ink",p[1]);s.setProperty("--hot",p[2]);document.documentElement.dataset.pal=i;window.PAL=P})()</script>
+<title>Resources – Jinwoo LEE</title>
+<meta name="description" content="Jinwoo LEE (이진우). KAIST Graduate School of Science and Technology Policy.">
+<!-- 검색에 나오게 하려면 아래 한 줄을 지우세요. (페이지마다 있습니다) -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Resources – Jinwoo LEE">
+<meta property="og:url" content="https://jinwoo.life/resources/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/raleway@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/500.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="tools"><button class="lang" type="button" id="lang">EN</button></div>
+<div class="shell">
+<nav class="side" aria-label="Main">
+<a class="mark" href="../" aria-label="Home">(⸝⸝ ◜~◝ ⸝⸝)</a>
+<a href="../">Home</a>
+<a href="../about/">About</a>
+<!-- 논문이 생기면 이 줄의 주석을 푸세요. (페이지마다 있습니다) <a href="../publications/">Publications</a> -->
+<a href="../projects/">Projects</a>
+<a href="../resources/" aria-current="page">Resources</a>
+</nav>
+<main id="top">
+<h1><span lang="ko">자료</span><span lang="en">Resources</span></h1>
+<p class="hint"><span lang="ko">누구나 쓸 수 있도록 공개한 도구와 자료입니다.</span><span lang="en">Tools and materials I have made public for anyone to use.</span></p>
+<h2><span lang="ko">도구</span><span lang="en">Tools</span><span>01</span></h2>
+<article class="card"><span class="kind">Web · Color Pipette</span><h3><span lang="ko">소리 정렬 실험</span><span lang="en">Listening test</span></h3><p><span lang="ko">색의 차이를 소리로 듣고 칩을 순서대로 정렬하는 웹 실험입니다. 응답은 CSV로 내려받습니다.</span><span lang="en">A web test where you listen to color differences as sound and sort the chips in order. Responses download as CSV.</span></p><div class="btns"><a class="btn" href="https://2jinw00.github.io/"><span lang="ko">열기</span><span lang="en">Open</span></a></div></article>
+<article class="card"><span class="kind">HTML · Color Pipette</span><h3>HSL Studio</h3><p><span lang="ko">색상, 채도, 명도를 한 축씩 바꾸며 소리가 어떻게 달라지는지 들어 보는 도구입니다.</span><span lang="en">A tool for hearing how the sound changes as hue, saturation, and lightness change one at a time.</span></p><div class="btns"><a class="btn" href="https://github.com/2jinw00/ColorPipette/blob/main/20261127_hsl_studio.html">GitHub</a></div></article>
+<h2><span lang="ko">수업 자료</span><span lang="en">Teaching materials</span><span>02</span></h2>
+<article class="card"><span class="kind">PDF · Color Pipette</span><h3><span lang="ko">15색 칩 수업 활동</span><span lang="en">15-color chip class activity</span></h3><p><span lang="ko">수업에서 색칩과 음원을 함께 쓰는 활동 자료입니다.</span><span lang="en">Printable color chips and audio for a classroom activity.</span></p><div class="btns"><a class="btn" href="https://github.com/2jinw00/ColorPipette/blob/main/20261118_class_pilot_15/ColorPipette_15_ColorChips_A4.pdf"><span lang="ko">색칩 PDF</span><span lang="en">Chips PDF</span></a><a class="btn" href="https://github.com/2jinw00/ColorPipette/tree/main/20261118_class_pilot_15"><span lang="ko">전체 자료</span><span lang="en">All files</span></a></div></article>
+<h2><span lang="ko">코드</span><span lang="en">Code</span><span>03</span></h2>
+<article class="card"><span class="kind">Code · Student government</span><h3>4KAISTUA</h3><p><span lang="ko">KAIST 학부 총학생회 의결기구 운영을 돕기 위해 만든 코드 모음입니다.</span><span lang="en">Code for running the decision-making bodies of the KAIST Undergraduate Association.</span></p><div class="btns"><a class="btn" href="https://github.com/2jinw00/4KAISTUA">GitHub</a></div></article>
+<!-- 자료를 추가하려면 위 article 하나를 복사해 고치세요. -->
+</main>
+</div>
+<footer><div><span>© 2026 Jinwoo LEE</span><span>That’s all for now, everyone. I’ll write more when something else asks to be noticed.</span></div></footer>
+<script src="../site.js"></script>
+</body></html>
